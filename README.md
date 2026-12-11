@@ -4,13 +4,13 @@
 
 A small English and Vietnamese reading practice room: record, listen back, compare recognised words, and practise a focused next line.
 
-[Open the app](https://say-again-mrbrolz.glazeddog2.chatgpt.site) · [Quest #20022](https://github.com/pollinations/pollinations/issues/20022)
+[Open the app](https://say-again-mrbrolz.glazeddog2.chatgpt.site) · [Catalog submission](https://github.com/pollinations/pollinations/issues/21906)
 
 ## Use it
 
 Choose a short passage. Record for up to one minute, or upload supported audio under 8 MB. Connect Pollinations and Compare my reading. Hear a reference reading separately, and download the practice notes.
 
-The Connect Pollinations control uses official Pollinations Pay. Visitors authorize their own generation budget and expiry. No shared provider key is bundled, no account-management permission is requested, and credentials are not written to this repository. Choose a small budget and short expiry on the consent screen. Requests may be billed even if you cancel them.
+The Connect Pollinations control uses official Pollinations Pay with Say Again’s publishable App Key (`pk_`). Its registered Redirect URI is `https://say-again-mrbrolz.glazeddog2.chatgpt.site/`, so visitors see Say Again and its author on the consent screen. Visitors authorize their own generation budget and expiry. No shared provider key is bundled, no account-management permission is requested, and credentials are not written to this repository. Choose a small budget and short expiry on the consent screen. Requests may be billed even if you cancel them.
 
 ## Implementation and privacy
 

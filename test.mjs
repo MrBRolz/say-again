@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {align,words} from './dist/alignment.js';
+test('punctuation, casing and Vietnamese characters do not create false differences',()=>{assert.equal(align('Xin chào, BẠN!','xin chào bạn').score,100);assert.deepEqual(words('Café, 123.'),['café','123']);});
+test('a missing word stays aligned with the subsequent words',()=>{const r=align('the little boat waits','the boat waits');assert.equal(r.score,75);assert.equal(r.matched,3);assert.deepEqual(r.items[1],{type:'missing',expected:'little',heard:''});});
+test('substitutions and extra words reduce word match; empty speech scores zero',()=>{assert.equal(align('red boat','blue boat now').score,33);assert.equal(align('hello world','').score,0);assert.throws(()=>align('','hi'));});

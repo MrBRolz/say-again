@@ -1,0 +1,170 @@
+:root {
+	--paper: #f3f0fa;
+	--surface: #fff;
+	--ink: #292445;
+	--muted: #69617d;
+	--accent: #6951b2;
+	--line: #d8d1e9;
+	--tint: #eee9f8;
+}
+.brand span {
+	color: #a18bd0;
+	margin-left: 0.4rem;
+}
+h1 {
+	max-width: 13ch;
+	font-weight: 650;
+}
+.sound-mark {
+	display: flex;
+	gap: 9px;
+	align-items: center;
+	height: 130px;
+	padding: 0 1.5rem;
+}
+.sound-mark i {
+	display: block;
+	width: 15px;
+	height: 50%;
+	border-radius: 20px;
+	background: #ae9ad1;
+}
+.sound-mark i:nth-child(2),
+.sound-mark i:nth-child(6) {
+	height: 76%;
+}
+.sound-mark i:nth-child(3) {
+	height: 90%;
+}
+.sound-mark i:nth-child(4) {
+	height: 100%;
+	background: #6951b2;
+}
+.sound-mark i:nth-child(5) {
+	height: 66%;
+}
+.sound-mark i:nth-child(7) {
+	height: 30%;
+}
+.recording {
+	background: #f6f3fb;
+	border-radius: 12px;
+	padding: 1.5rem;
+	text-align: center;
+}
+.recording .actions {
+	justify-content: center;
+}
+.record-ring {
+	border: 7px solid #dcd2ee;
+	border-radius: 50%;
+	width: 106px;
+	height: 106px;
+	display: grid;
+	place-items: center;
+	margin: auto auto 1rem;
+	font-size: 1.4rem;
+	font-variant-numeric: tabular-nums;
+}
+.record-ring.active {
+	border-color: #c74c6a;
+	background: #fff0f3;
+}
+.upload {
+	position: relative;
+	display: inline-block;
+	border: 1px solid var(--line);
+	border-radius: 8px;
+	padding: 0.65rem 1rem;
+	font-size: 1rem;
+	overflow: hidden;
+	cursor: pointer;
+	background: white;
+}
+.upload input {
+	position: absolute;
+	opacity: 0;
+	inset: 0;
+	cursor: pointer;
+	margin: 0;
+}
+audio {
+	width: 100%;
+}
+.feedback {
+	min-height: 600px;
+}
+.speech-drawing {
+	font-family: Georgia, serif;
+	font-size: 11rem;
+	line-height: 1;
+	color: #c7b8e3;
+	margin-top: 2rem;
+}
+.scoreline {
+	display: flex;
+	align-items: center;
+	gap: 2rem;
+	margin-bottom: 1.5rem;
+}
+.scoreline > div {
+	display: flex;
+	flex-direction: column;
+}
+.score {
+	font-size: 4rem;
+	letter-spacing: -0.06em;
+	font-weight: 750;
+	line-height: 1;
+}
+.correct {
+	background: #e3f2e9;
+	color: #214b36;
+}
+.missed {
+	background: #ffefcf;
+	color: #7b5414;
+	text-decoration: underline wavy;
+}
+.extra {
+	background: #f8e3ea;
+	color: #8a2e4c;
+}
+.legend {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	font-size: 0.875rem;
+}
+.legend span,
+#alignment span {
+	padding: 0.15rem 0.4rem;
+	border-radius: 4px;
+}
+#alignment {
+	display: flex;
+	gap: 0.4rem;
+	flex-wrap: wrap;
+	line-height: 1.9;
+	margin: 1rem 0 2rem;
+}
+summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+#coaching li {
+	margin-bottom: 0.7rem;
+}
+#history {
+	margin-top: 1rem;
+	color: var(--muted);
+	font-size: 0.875rem;
+}
+@media (max-width: 780px) {
+	.sound-mark {
+		display: none;
+	}
+	.feedback {
+		min-height: 350px;
+	}
+}

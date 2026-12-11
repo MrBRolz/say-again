@@ -1,0 +1,104 @@
+{
+  "target": "I noticed something new on my walk today. A small change can make an ordinary day interesting.",
+  "transcript": " Hello, welcome to the Pollinations API Learning Quest, December 10th.",
+  "comparison": {
+    "score": 0,
+    "matched": 0,
+    "expected": 17,
+    "heard": 10,
+    "items": [
+      {
+        "type": "missing",
+        "expected": "i",
+        "heard": ""
+      },
+      {
+        "type": "missing",
+        "expected": "noticed",
+        "heard": ""
+      },
+      {
+        "type": "missing",
+        "expected": "something",
+        "heard": ""
+      },
+      {
+        "type": "missing",
+        "expected": "new",
+        "heard": ""
+      },
+      {
+        "type": "missing",
+        "expected": "on",
+        "heard": ""
+      },
+      {
+        "type": "missing",
+        "expected": "my",
+        "heard": ""
+      },
+      {
+        "type": "missing",
+        "expected": "walk",
+        "heard": ""
+      },
+      {
+        "type": "replace",
+        "expected": "today",
+        "heard": "hello"
+      },
+      {
+        "type": "replace",
+        "expected": "a",
+        "heard": "welcome"
+      },
+      {
+        "type": "replace",
+        "expected": "small",
+        "heard": "to"
+      },
+      {
+        "type": "replace",
+        "expected": "change",
+        "heard": "the"
+      },
+      {
+        "type": "replace",
+        "expected": "can",
+        "heard": "pollinations"
+      },
+      {
+        "type": "replace",
+        "expected": "make",
+        "heard": "api"
+      },
+      {
+        "type": "replace",
+        "expected": "an",
+        "heard": "learning"
+      },
+      {
+        "type": "replace",
+        "expected": "ordinary",
+        "heard": "quest"
+      },
+      {
+        "type": "replace",
+        "expected": "day",
+        "heard": "december"
+      },
+      {
+        "type": "replace",
+        "expected": "interesting",
+        "heard": "10th"
+      }
+    ]
+  },
+  "date": "2026-12-11T05:23:11.650Z",
+  "tips": [
+    "Read the sentence slowly once, then again slightly faster—focus on smooth flow between words (not word-by-word).",
+    "Emphasize meaning: put a light stress on “noticed,” “new,” and “walk,” and pause briefly at “today.”",
+    "Do a final read with expression: smile on “interesting” and make “small change” sound thoughtful and hopeful."
+  ],
+  "nextLine": "A small change can make an ordinary day feel special."
+}
